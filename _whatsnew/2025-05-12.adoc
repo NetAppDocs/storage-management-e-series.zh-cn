@@ -4,6 +4,7 @@
 
 
 
+[[bluexp-access-role-needed]]
 === 需要BlueXP访问角色
 
 您现在需要以下访问角色之一才能在 BlueXP 中查看、发现或管理 E-Series：Organization admin、Folder or project admin、Storage admin 或 System health specialist。 https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["了解BlueXP访问角色。"^]

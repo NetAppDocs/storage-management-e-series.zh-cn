@@ -18,10 +18,12 @@ summary: 了解在BlueXP中管理 E 系列系统的新功能。
 
 
 
+[[06-oct-2025]]
 == 2025年10月6日
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXP现在是NetApp Console
 
 NetApp Console建立在增强和重组的BlueXP基础之上，可在企业级内部和云环境中集中管理NetApp存储和NetApp Data Services，提供实时洞察、更快的工作流程和简化的管理，并且高度安全且合规。
@@ -30,20 +32,24 @@ NetApp Console建立在增强和重组的BlueXP基础之上，可在企业级内
 
 
 
+[[12-may-2025]]
 == 2025年5月12日
 
 
 
+[[bluexp-access-role-needed]]
 === 需要BlueXP访问角色
 
 您现在需要以下访问角色之一才能在 BlueXP 中查看、发现或管理 E-Series：Organization admin、Folder or project admin、Storage admin 或 System health specialist。 https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["了解BlueXP访问角色。"^]
 
 
 
+[[18-september-2022]]
 == 2022年9月18日
 
 
 
+[[support-for-e-series]]
 === 支持 E 系列
 
 您现在可以直接从BlueXP发现您的 E 系列系统。发现 E 系列系统可为您提供混合多云数据的完整视图。

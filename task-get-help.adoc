@@ -7,7 +7,7 @@ summary: 'NetApp以多种方式为BlueXP提供支持。全天候提供广泛的�
 = 获取帮助
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/console-family/media/
 
 
 [role="lead"]
@@ -15,6 +15,7 @@ NetApp以多种方式为NetApp Console及其云服务提供支持。全天候提
 
 
 
+[[get-support-for-a-cloud-provider-file-service]]
 == 获取云提供商文件服务的支持
 
 有关云提供商文件服务、其基础设施或使用该服务的任何解决方案的技术支持，请参阅该产品的文档。
@@ -28,6 +29,7 @@ NetApp以多种方式为NetApp Console及其云服务提供支持。全天候提
 
 
 
+[[use-self-support-options]]
 == 使用自助选项
 
 这些选项每周 7 天、每天 24 小时免费提供：
@@ -48,6 +50,7 @@ NetApp以多种方式为NetApp Console及其云服务提供支持。全天候提
 
 
 
+[[create-a-case-with-netapp-support]]
 == 向NetApp支持创建案例
 
 除了上述自助支持选项之外，您还可以在激活支持后与NetApp支持专家合作解决任何问题。
@@ -84,7 +87,7 @@ NetApp以多种方式为NetApp Console及其云服务提供支持。全天候提
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/screenshot-create-case.png["创建案例表单的屏幕截图，可让您向NetApp支持创建案例。"]
+image:screenshot-create-case.png["创建案例表单的屏幕截图，可让您向NetApp支持创建案例。"]
 
 
 
@@ -104,6 +107,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/scr
 
 
 
+[[manage-your-support-cases]]
 == 管理您的支持案例
 
 您可以直接从控制台查看和管理活动和已解决的支持案例。您可以管理与您的 NSS 帐户和公司相关的案例。
@@ -137,10 +141,10 @@ image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/scr
 ** 在“组织的案例”下，选择“查看”以查看与您的公司相关的所有案例。
 ** 通过选择精确的日期范围或选择不同的时间范围来修改日期范围。
 ** 过滤列的内容。
-** 通过选择image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-table-columns.png["表格中出现的加号图标"]然后选择您想要显示的列。
+** 通过选择 image:icon-table-columns.png["表格中出现的加号图标"] 然后选择要显示的列来更改表格中显示的列。
 
 
-. 通过选择管理现有案例image:https://raw.githubusercontent.com/NetAppDocs/console-family/main/media/icon-table-action.png["表格最后一列中出现的带有三个点的图标"]并选择其中一个可用选项：
+. 通过选择 image:icon-table-action.png["表格最后一列中出现的带有三个点的图标"] 并选择一个可用选项来管理现有个案：
 +
 ** *查看案例*：查看有关特定案例的完整详细信息。
 ** *更新案例说明*：提供有关您的问题的更多详细信息，或选择*上传文件*以附加最多五个文件。
